@@ -27,7 +27,8 @@ A person's attitude also depends on issues such as his salary, status, work as s
 • Affective component The affective component of attitudes refer to your feelings or emotions linked to an attitude object. Affective responses influence attitudes in a number of ways. For example, many people are afraid/scared of spiders. So this negative affective response is likely to cause you to have a negative attitude towards spiders.
 • Behavioural component The behavioural component of attitudes refer to past behaviours or experiences regarding an attitude object. The idea that people might infer their attitudes from their previous actions. 
 
-**Emotion **
+
+**Emotion**
 
 Emotion is a common component in persuasion, social influence, and attitude change. Much of attitude research emphasized the importance of affective or emotion components. Emotion works hand-in-hand with the cognitive process, or the way we think, about an issue or situation
 
