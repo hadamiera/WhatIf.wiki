@@ -23,10 +23,12 @@ Artist : Pipilotti Rist
 Artwork : Pixel Forest and Worry Will Vanish
 Visitors are invited to experience these two works of art in two different ways. For Pixel Forest, take a stroll through the installation, which the artist describes as “a digital image that has exploded in space.” As you watch Worry Will Vanish, recline on pillows and relax, losing yourself in Rist’s universe.
 
+![](https://static.mfah.com/app/images/26227581-e251-e711-80cf-0050569125fe.636331386944524475.jpg?maxWidth=1600&maxHeight=1600&format=jpg&quality=90)
+
 [https://www.youtube.com/watch?v=COxTQ82zQfs](https://www.youtube.com/watch?v=COxTQ82zQfs)
 
 ## Background Research
-Pipilotti Rist produces multi-projector video installations that fuse the corporeal and the spiritual in what have been called near-psychedelic experiences. Her rich vocabulary of sensual experience contrasts the familiar with the strange, teasing out our secret desires. Rist attempts to break down the barriers between public and private space, creating fantastic, pleasure-palace domestic interiors that include video, music, light effects, and furniture. “The idea,” she explains, “is that now we’ve explored the whole geographical world, pictures or films are the new, unexplored spaces into which we can escape.” In 2009 she created Pour Your Body Out, a 25-foot video installation projected in the atrium of the Museum of Modern Art. Visitors were encouraged to take off their shoes and lounge on big comfortable cushions while they experienced the colorful video projected overhead.
+Pipilotti Rist produces multi-projector video installations that fuse the corporeal and the spiritual in what have been called **near-psychedelic experiences**. Her rich vocabulary of sensual experience contrasts the familiar with the strange, teasing out our secret desires. Rist attempts to break down the barriers between public and private space, creating fantastic, pleasure-palace domestic interiors that include video, music, light effects, and furniture. “The idea,” she explains, “is that now we’ve explored the whole geographical world, pictures or films are the new, unexplored spaces into which we can escape.” In 2009 she created Pour Your Body Out, a 25-foot video installation projected in the atrium of the Museum of Modern Art. Visitors were encouraged to take off their shoes and lounge on big comfortable cushions while they experienced the colorful video projected overhead.
 
 
 ## Installation Planning
