@@ -1,5 +1,5 @@
 # Topic
-Appreciation
+My topic is about appreciation. Experience different perspective of your life through a visual. Wealth is something that everyone earn and each one has different fortune. This artwork presents the two different lives on which you can experience.
 
 # Project Argument
 We tend to forget the possessions that we have in our life when everything is adequate.
