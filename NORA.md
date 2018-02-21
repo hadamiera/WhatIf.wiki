@@ -49,23 +49,48 @@ Appreciation is acknowledge the value and meaning of something, an event, a beha
 There are two dual sided screen. The video will be projected on each screens. 1 screen will project a video of Prosperous live, and the other is Indigent. The PIR sensor will detect a person for the video to start playing. The audience then experience a different perspective of two lives. The audience then can proceed to the appreciation hanging wall after watching the video to write their feedback on what they appreciate about in life.
 
 ### Technological Specifications
-Software
-Arduino 
+**Software**
+* Arduino 
 
-Equipments
-Projector 				     x2
-PIR Sensor      				     x2
-Acrylic 170cm x 180cm    	    	     x2
-Metal Frame
-Ply Wood
-Fishing string
-Paper
-UV Light (optional)
+**Equipments**
+* Projector 				     x2
+* PIR Sensor      				     x2
+* Acrylic 170cm x 180cm    	    	     x2
+* Metal Frame
+* Ply Wood
+* Fishing string
+* Paper
+* UV Light (optional)
 
 Budget Total = RM600 - RM1000
 
 
 ## Plan B
+
+![35620792-272b68b0-06bd-11e8-9569-084acb6548c8](https://user-images.githubusercontent.com/34098178/36495098-2975730a-176f-11e8-8156-ced328fd0141.jpg)
+![installation03 240](https://user-images.githubusercontent.com/34098178/36495108-2f742922-176f-11e8-8e77-c70b021ff81a.jpg)
+
+### Interaction Flow
+
+The video will be projected on the curve screen. The screen will be playing a trailer of a video and when a person is in front of the screen, it will change to a question that they can choose. They have to interact(hand gesture) with the screen to start watching the video and feel the experience of another perspective life. The kinect will detect where they will click on the screen. When the video is over, they will have a choice to write whatever they feel on a piece of paper and stick it on the wall under the UV light. 
+
+
+### Technological Specifications
+**Software**
+* Arduino
+* Processing 
+
+**Equipments**
+* Projector 				     x2
+* Kinect      				     
+* Curve board 170cm x 180cm    	    
+* Ply Wood
+* Paper
+* UV Light (optional)
+
+Budget Total = RM600 - RM1000
+
+
 
 
 
