@@ -91,6 +91,28 @@ The video will be projected on the curve screen. The screen will be playing a tr
 Budget Total = RM600 - RM1000
 
 
+## Plan C
+
+![picture1](https://user-images.githubusercontent.com/34098178/36495424-19e02cea-1770-11e8-99dc-b8f623ec2215.png)
+![picture2](https://user-images.githubusercontent.com/34098178/36495425-1a1331f8-1770-11e8-93f3-0f9e177d8dd5.png)
+
+### Interaction Flow
+
+The video are projected on the fog to give an effect of Hologram. The sensor will detect a person for the video to start playing. The video will play 2 different lives next to each other on the fog. The audience can experience it through a fog hologram.
+
+### Technological Specifications
+**Software**
+* Processing
+
+**Equipments**
+* Projector 				   
+* PVC Pipe 				     
+* Fog Machine    	    
+* Metal Frame
+
+
+Budget Total = RM400 - RM600
+
 
 
 
